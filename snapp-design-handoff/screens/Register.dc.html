@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>snapp · Register</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:#16140F}a:hover{color:#C7361C}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; display: flex; flex-direction: column; overflow: hidden; background: #F6F4EF; color: #16140F; font-family: Inter, system-ui, sans-serif; padding: 24px 24px 32px">
+<a href="Login.dc.html" aria-label="Back to log in" style="width: 44px; height: 44px; margin-left: -10px; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+</a>
+<h1 style="margin: 16px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; line-height: 38px; letter-spacing: -0.02em">Create your account</h1>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 24px; color: #6B665C">Post, follow, scroll. That's all of it.</p>
+<form style="display: flex; flex-direction: column; gap: 16px; margin-top: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="email" style="font-size: 14px; font-weight: 600">Email</label>
+<input id="email" type="email" autocomplete="email" value="kemi@example.com" style="height: 48px; padding: 0 14px; border: 1.5px solid #D3CEC2; border-radius: 12px; background: #FFFFFF; font: 400 16px Inter, sans-serif; color: #16140F">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="username" style="font-size: 14px; font-weight: 600">Username</label>
+<input id="username" type="text" autocomplete="username" value="kemi" aria-invalid="true" aria-describedby="username-error" style="height: 48px; padding: 0 14px; border: 1.5px solid #A82E17; border-radius: 12px; background: #FFFFFF; font: 400 16px Inter, sans-serif; color: #16140F">
+<span id="username-error" style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #A82E17">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v6M12 16.5v.5"></path></svg>
+That username is taken. Try kemi.a or kemi_shoots.
+</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="pw" style="font-size: 14px; font-weight: 600">Password</label>
+<input id="pw" type="password" autocomplete="new-password" aria-describedby="pw-hint" style="height: 48px; padding: 0 14px; border: 1.5px solid #D3CEC2; border-radius: 12px; background: #FFFFFF; font: 400 16px Inter, sans-serif; color: #16140F">
+<span id="pw-hint" style="font-size: 13px; color: #6B665C">At least [MIN] characters.</span>
+</div>
+<a href="Main.dc.html" style="height: 52px; margin-top: 8px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #C7361C; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Create account</a>
+</form>
+<p style="margin: auto 0 0; text-align: center; font-size: 15px; color: #6B665C">Already on snapp? <a href="Login.dc.html" style="color: #A82E17; font-weight: 600">Log in</a></p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
